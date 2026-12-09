@@ -1,6 +1,9 @@
 {
- "lock": true,
+ "lock": false,
  "users": [
   "18b77c15b02d31103fee15651763d969eddd7fe8f407d761acba1a596c7eebb1"
- ]
+ ],
+ "packs": {
+  "gyeonjahee": []
+ }
 }
